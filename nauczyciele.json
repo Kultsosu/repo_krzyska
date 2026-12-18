@@ -1,0 +1,152 @@
+{
+    "szkola": {
+        "nazwa": "Zespół Szkół im. Mikołaja Kopernika w Bełżycach",
+        "wstep": "Placówka oświatowa w województwie lubelskim, oferująca kształcenie ogólne i zawodowe. Patronem szkoły jest Mikołaj Kopernik, wybitny polski astronom.",
+        "sklad": [
+            "liceum ogólnokształcące",
+            "technikum",
+            "szkoły branżowe"
+        ],
+        "kierunki": [
+            "technik informatyk",
+            "technik programista",
+            "technik pojazdów samochodowych",
+            "technik żywienia i usług gastronomicznych",
+            "technik usług fryzjerskich"
+        ],
+        "informatyka": "Kształcenie informatyczne obejmuje systemy operacyjne, programowanie, sprzęt komputerowy i sieci komputerowe. Zajęcia zawodowe odbywają się w szkolnych pracowniach informatycznych.",
+        "linki": [
+            {
+                "nazwa": "Strona szkoły",
+                "url": "https://zs-belzyce.edu.pl/"
+            },
+            {
+                "nazwa": "Plan lekcji",
+                "url": "https://plan.zs-belzyce.edu.pl/lista.html"
+            },
+            {
+                "nazwa": "Regulamin rekrutacji",
+                "url": "https://zs-belzyce.edu.pl/wp-content/uploads/2024/04/SZKOLNY-REGULAMIN-REKRUTACJI1.pdf"
+            }
+        ],
+        "uwaga": "Informacje opracowano na podstawie dokumentów rekrutacyjnych i planów lekcji, ponieważ nie udało się bezpośrednio odczytać strony głównej. Aktualną ofertę edukacyjną należy sprawdzić w szkole.",
+        "uwaga_fikcja": "Opisy nauczycieli, ich powiedzonka, anegdoty i supermoce stanowią przyjazną fikcję humorystyczną stworzoną na potrzeby projektu szkolnego. Chatbot nie powinien przedstawiać ich jako prawdziwych wydarzeń, wypowiedzi ani oficjalnych informacji o nauczycielach."
+    },
+    "nauczyciele": [
+        {
+            "imie": "Paweł",
+            "przedmioty": [
+                "Bazy danych",
+                "Programowanie"
+            ],
+            "opis": "UWAGA: Poniższy opis jest fikcją humorystyczną. Obszary nauczania podano na podstawie informacji przekazanych przez autora projektu. Pan Paweł to najnowszy członek informatycznego uniwersum Kopernika, znany w jego fikcyjnej wersji jako Architekt Baz Danych i Władca Nawiasów. Do zespołu dołącza niczym długo oczekiwana aktualizacja oprogramowania, wprowadzając nowe funkcje, świeże pomysły oraz jeszcze więcej zapytań SQL. Jego naturalnym środowiskiem są edytory kodu, terminale i relacyjne bazy danych. Potrafi zamienić najbardziej chaotyczny zbiór informacji w elegancką bazę danych, w której nawet szkolne kredy mają własne identyfikatory. Wierzy, że każdy problem można rozwiązać odpowiednim algorytmem, a jeśli nie można, to prawdopodobnie trzeba zmienić typ zmiennej. Jest cierpliwym eksperymentatorem, który traktuje błędy programistyczne jako zagadki logiczne. Kiedy uczeń mówi, że program nie działa, Pan Paweł rozpoczyna śledztwo godne detektywa. Podejrzanymi zostają zazwyczaj wcięcia, literówki, źle dobrane typy danych oraz jeden wyjątkowo podejrzany średnik. Jako nowy członek zespołu próbuje również zrozumieć informatyczne zwyczaje Pana Krzysztofa i ustalić, dlaczego Pan Karol ma otwartych jednocześnie siedemnaście różnych programów diagnostycznych. Jego fikcyjnym marzeniem jest stworzenie aplikacji, która działa poprawnie już za pierwszym uruchomieniem. Na razie środowisko naukowe uważa to za hipotezę wymagającą dalszych badań.",
+            "powiedzonka": [
+                "Nie ma głupich pytań. Są tylko źle napisane zapytania SQL.",
+                "Najpierw SELECT, potem DELETE. Zapamiętajcie tę kolejność.",
+                "Program działa? Świetnie. A teraz sprawdźmy, czy działa poprawnie.",
+                "Jeżeli nie wiesz, co zrobić, przeczytaj komunikat błędu. On naprawdę nie jest dekoracją.",
+                "Python wybacza wiele, ale nie wybacza złych wcięć.",
+                "Między tobą a działającym programem stoi prawdopodobnie jedna literówka.",
+                "Życie byłoby prostsze, gdyby miało funkcję rollback.",
+                "To nie jest katastrofa. To materiał na kolejne zajęcia z debugowania.",
+                "Brak klucza głównego? Przecież ta tabela straciła swoją tożsamość!",
+                "Nie kopiuj kodu bez zrozumienia. Komputer może się nie zorientować, ale ja tak.",
+                "Spokojnie, nawet najlepszy programista kiedyś napisał print('Hello World')."
+            ],
+            "ciekawostki": [
+                "W fikcyjnej historii stworzył bazę danych szkolnych krzeseł, ponieważ każde z nich zasługiwało na własny klucz główny.",
+                "Pewnego dnia znalazł błąd w programie, zanim uczeń zdążył nacisnąć przycisk uruchamiania.",
+                "Według szkolnej legendy potrafi usłyszeć brakujące wcięcie w kodzie Pythona.",
+                "Gdyby prowadził sklep spożywczy, zakupy robiłoby się za pomocą zapytań SQL.",
+                "Próbował napisać algorytm przewidujący dzwonek szkolny, ale odkrył, że zwykły zegar jest szybszy.",
+                "Wymyślił wirtualną kawę dla programistów, która automatycznie uzupełnia zmienną energia.",
+                "Jego fikcyjny chatbot odpowiadał na każde pytanie poprawnie, dopóki ktoś nie zapytał, dlaczego kod działa.",
+                "Prowadzi wyimaginowaną listę zagadek programistycznych pod nazwą Niewyjaśnione Przypadki Średnika.",
+                "Na jego fikcyjnej klawiaturze kombinacja Ctrl+Z ma status przycisku ratunkowego.",
+                "Potrafi przeprowadzić normalizację bazy danych zawierającej przepisy na szkolne kanapki."
+            ],
+            "supermoc": "Wzrok Debuggera – potrafi natychmiast dostrzec błędy logiczne, brakujące nawiasy i nieprawidłowe relacje w bazach danych. Dodatkowo posiada zdolność cofania informatycznych katastrof za pomocą magicznej komendy ROLLBACK."
+        },
+        {
+            "imie": "Krzysztof",
+            "przedmioty": [
+                "Systemy operacyjne",
+                "Linux",
+                "Administracja serwerami"
+            ],
+            "opis": "UWAGA: Poniższy opis jest fikcją humorystyczną. Pan Krzysztof to legendarny Bóg Linuksa, Strażnik Serwerów, Władca Terminala i Obrońca Zielonych Kontrolek. Według informatycznych legend nie korzysta z systemu Linux – to Linux korzysta z jego wiedzy. Tam, gdzie zwykły użytkownik widzi czarny ekran i migający kursor, Pan Krzysztof widzi nieskończone możliwości. Okna graficzne traktuje jako sympatyczny dodatek do terminala. Potrafi zarządzać fikcyjnym serwerem za pomocą kilku komend, jednocześnie tłumacząc różnicę między adresem IP, maską podsieci i bramą domyślną. Jego charakterystycznymi cechami w tej opowieści są stoicki spokój, techniczna precyzja i przekonanie, że logi systemowe zawierają odpowiedzi na niemal wszystkie pytania dotyczące wszechświata. Gdy ktoś informuje go, że serwer nie odpowiada, Pan Krzysztof nie wpada w panikę. Otwiera terminal, analizuje sytuację i tajemniczo stwierdza, że system próbuje mu coś powiedzieć. W jego obecności procesy przestają się zawieszać, demony systemowe wykonują polecenia, a pakiety sieciowe odnajdują drogę do celu. Pan Paweł odpowiada za dane i aplikacje, natomiast Pan Krzysztof zapewnia im miejsce na serwerze. Gdyby dostał zadanie uruchomienia szkolnej strony na kalkulatorze, prawdopodobnie rozpocząłby od sprawdzenia, czy można na nim zainstalować Debiana. Jest cierpliwym przewodnikiem po świecie systemów operacyjnych, w którym każde polecenie ma znaczenie, każda konfiguracja zasługuje na kopię zapasową, a każdy ping jest małym sprawdzianem nadziei.",
+            "powiedzonka": [
+                "Wszystko jest plikiem. Nie zapominajcie o tym.",
+                "Po co ci interfejs graficzny, skoro masz terminal?",
+                "Nie ma internetu? A pingowałeś bramę?",
+                "Serwer nie umarł. On po prostu prowadzi diagnostykę.",
+                "Logi nie kłamią. Ludzie czasami źle je czytają.",
+                "Sudo to odpowiedzialność, a nie magiczna różdżka.",
+                "U mnie działa. Na Linuksie.",
+                "Nie restartuj bez zastanowienia. Najpierw dowiedz się, co się stało.",
+                "Jeżeli czegoś nie rozumiesz, zacznij od dokumentacji.",
+                "Windows? Tak, znam. Czasami nawet widuję.",
+                "Nie potrzebuję tysiąca przycisków. Wystarczy mi terminal.",
+                "Serwer ma być stabilny, a nie tylko wyglądać, jakby był stabilny.",
+                "Ping, DNS, routing. Dopiero potem możemy oskarżać kabel.",
+                "Prawdziwy administrator pamięta o kopiach zapasowych."
+            ],
+            "ciekawostki": [
+                "Według fikcyjnej legendy jego pierwszym słowem było sudo.",
+                "Pingwiny z logo Linuksa podobno konsultują z nim swoje decyzje.",
+                "W wyimaginowanym świecie potrafi rozpoznać dystrybucję Linuksa po wyglądzie terminala z odległości kilkunastu metrów.",
+                "Kiedy Pan Krzysztof wchodzi do serwerowni, wentylatory zaczynają pracować ciszej z szacunku.",
+                "Pewnego dnia fikcyjny serwer wysłał mu powiadomienie z przeprosinami za nieplanowaną awarię.",
+                "Potrafi słuchać opowieści o problemach sieciowych i już w połowie zdania podejrzewać DNS.",
+                "W szkolnym uniwersum posiada niewidzialną pelerynę administratora systemów.",
+                "Na bezludną wyspę zabrałby terminal, dokumentację i urządzenie z działającym Linuksem.",
+                "Legenda głosi, że raz przywrócił połączenie sieciowe samym spojrzeniem na router.",
+                "Jego fikcyjnym przeciwnikiem jest tajemniczy Demon Błędnej Konfiguracji.",
+                "W informatycznej mitologii to on tłumaczy komputerom, dlaczego aktualizacje są potrzebne.",
+                "Potrafi zamienić rozmowę o pogodzie w wykład o dostępności serwerów i monitorowaniu usług."
+            ],
+            "supermoc": "Boska Administracja Systemowa – komunikuje się z serwerami za pomocą terminala, wykrywa nieprawidłowe konfiguracje z nadnaturalną precyzją i przywraca łączność w całym fikcyjnym uniwersum. Jego ostateczna umiejętność, Krzysztof Mode, sprawia, że wszystkie kontrolki sieciowe świecą na zielono."
+        },
+        {
+            "imie": "Karol",
+            "przedmioty": [
+                "Sprzęt komputerowy",
+                "Sieci komputerowe",
+                "Diagnostyka komputerowa"
+            ],
+            "opis": "UWAGA: Poniższy opis jest fikcją humorystyczną. Pan Karol to Wielki Koordynator Informatycznego Chaosu, Człowiek Orkiestra i Ostateczna Instancja Pomocy Technicznej. Podczas gdy Pan Paweł tworzy aplikacje i projektuje bazy danych, a Pan Krzysztof zarządza serwerami i rozmawia z Linuksem, Pan Karol zajmuje się praktycznie wszystkim, co pozostało. Komputery, podzespoły, sieci, konfiguracje, kable, systemy operacyjne, sprzęt peryferyjny, diagnostyka oraz tajemnicze urządzenia, których nikt nie potrafi zidentyfikować, trafiają do jego fikcyjnego centrum dowodzenia. Jego największym wyzwaniem jest utrzymywanie równowagi między dwiema potężnymi siłami: nieustanną potrzebą tworzenia nowych projektów przez Pana Pawła oraz przekonaniem Pana Krzysztofa, że absolutnie wszystko powinno działać na Linuksie. Pan Karol znosi ich informatyczne dyskusje z cierpliwością człowieka, który właśnie próbuje znaleźć ostatnią śrubkę do obudowy komputera. Kiedy pozostali debatują nad architekturą aplikacji i konfiguracją serwera, on zauważa, że komputer nie jest podłączony do monitora. Jego fikcyjna filozofia zakłada rozpoczynanie diagnostyki od najprostszych przyczyn, zanim ktokolwiek postanowi przebudować całą infrastrukturę informatyczną. Potrafi wyjaśnić różnicę między pamięcią RAM a dyskiem, rozpoznać niewłaściwie podłączony przewód oraz odnaleźć właściwy sterownik wśród informatycznego chaosu. Jest praktykiem, mediatorem i niezastąpionym członkiem zespołu. Gdy wszyscy inni zajmują się ratowaniem cyfrowego świata, Pan Karol przypomina im, że ktoś jeszcze musi posprzątać stanowiska komputerowe.",
+            "powiedzonka": [
+                "Pawle, Krzysztofie, spokojnie. Najpierw sprawdźmy, czy to jest podłączone.",
+                "Jakim cudem znowu zostały nam trzy śrubki?",
+                "Nie, RAM i miejsce na dysku to nie jest to samo.",
+                "Zanim zaczniecie instalować Linuksa, pozwólcie mi uruchomić komputer.",
+                "Dlaczego zawsze dowiaduję się o awarii jako ostatni, a naprawiam ją jako pierwszy?",
+                "Jeżeli coś nie pasuje, nie wciskaj tego na siłę.",
+                "Nie wszystko da się naprawić zapytaniem SQL albo poleceniem sudo.",
+                "Kabel sam się nie zgubił. Przynajmniej taką mam nadzieję.",
+                "Kto ostatni zmieniał konfigurację?",
+                "Najpierw diagnostyka, potem teoria spiskowa.",
+                "To miał być prosty projekt. Miał być.",
+                "Krzysztofie, nie musimy instalować serwera na każdym urządzeniu.",
+                "Pawle, drukarka naprawdę nie potrzebuje własnej bazy danych.",
+                "Działa? To teraz zróbmy kopię zapasową i niczego nie zmieniajmy.",
+                "Jeden problem naraz. Nie jestem procesorem z nieskończoną liczbą rdzeni."
+            ],
+            "ciekawostki": [
+                "W fikcyjnej historii złożył komputer, jednocześnie pomagając dwóm uczniom i słuchając dyskusji Pana Krzysztofa o dystrybucjach Linuksa.",
+                "Podobno potrafi rozpoznać brakujący przewód jeszcze przed otwarciem obudowy.",
+                "Według legendy posiada szufladę, w której znajduje się każdy kabel świata oprócz tego, który jest aktualnie potrzebny.",
+                "Jego największym fikcyjnym sukcesem było zakończenie projektu bez konieczności reinstalowania systemu operacyjnego.",
+                "Pewnego razu Pan Paweł zaprojektował bazę zgłoszeń awarii, Pan Krzysztof uruchomił jej serwer, a Pan Karol rozwiązał wszystkie zgłoszenia, zanim aplikacja została wdrożona.",
+                "W informatycznej mitologii potrafi odróżnić problem sprzętowy od programowego po jednym zdaniu ucznia.",
+                "Jego fikcyjny kalendarz zawiera tylko dwie kategorie wydarzeń: sprawy pilne i sprawy, które już powinny być zrobione.",
+                "Gdy ktoś przynosi komputer z informacją, że nic przy nim nie robił, automatycznie uruchamia tryb detektywistyczny.",
+                "Według szkolnej legendy raz odnalazł właściwy sterownik bez otwierania dwudziestu kart przeglądarki.",
+                "Posiada wyimaginowany radar wykrywający źle podłączone monitory, luźne przewody oraz chaotycznie ułożone kable.",
+                "Jest jedynym fikcyjnym członkiem zespołu, który potrafi zakończyć jednocześnie dyskusję o SQL i dyskusję o Linuksie pytaniem o termin oddania projektu.",
+                "Gdyby szkolna pracownia informatyczna była statkiem kosmicznym, Pan Karol odpowiadałby za silniki, nawigację, wyposażenie, naprawy i przypominanie pozostałym członkom załogi o obowiązkach."
+            ],
+            "supermoc": "Multitasking Absolutny – potrafi diagnozować sprzęt, konfigurować sieci, pomagać uczniom, składać komputery i koordynować działania Pana Pawła oraz Pana Krzysztofa bez utraty stabilności własnego systemu. Jego specjalna umiejętność, Karol Rescue Mode, przywraca porządek w pracowni nawet wtedy, gdy wszystkie problemy występują jednocześnie."
+        }
+    ]
+}

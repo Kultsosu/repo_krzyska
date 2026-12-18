@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopernik IT</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" href="/images/logo.png">
+</head>
+<body>
+
+    <nav>
+        <a class="brand" href="/">
+            <img src="/images/logo.png" alt="Logo">
+            <span>Kopernik IT</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="/">Strona główna</a>
+            <a href="/pawel">Pan Paweł</a>
+            <a href="/krzysztof">Pan Krzysztof</a>
+            <a href="/karol">Pan Karol</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>{{ szkola.nazwa }}</h1>
+            <p>Poznaj informatyczny świat Kopernika.</p>
+            <a class="primary-button" href="#nauczyciele">
+                Poznaj nauczycieli
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section id="nauczyciele">
+            <h2>Nasi nauczyciele</h2>
+
+            <div class="teacher-grid">
+
+                <a class="teacher-card" href="/pawel">
+                    <img src="/images/pawel.png" alt="">
+                    <h3>Pan Paweł</h3>
+                    <p>Architekt Baz Danych</p>
+                </a>
+
+                <a class="teacher-card" href="/krzysztof">
+                    <img src="/images/krzysztof.png" alt="">
+                    <h3>Pan Krzysztof</h3>
+                    <p>Bóg Linuksa</p>
+                </a>
+
+                <a class="teacher-card" href="/karol">
+                    <img src="/images/karol.png" alt="">
+                    <h3>Pan Karol</h3>
+                    <p>Koordynator Informatycznego Chaosu</p>
+                </a>
+
+            </div>
+        </section>
+
+        <div class="content-grid">
+
+            <section class="panel">
+                <h2>O naszej szkole</h2>
+                <p>{{ szkola.wstep }}</p>
+
+                <h3>W skład zespołu wchodzą</h3>
+                <ul>
+                    {% for x in szkola.sklad %}<li>{{ x }}</li>{% endfor %}
+                </ul>
+
+                <h3>Kierunki</h3>
+                <ul>
+                    {% for x in szkola.kierunki %}<li>{{ x }}</li>{% endfor %}
+                </ul>
+
+                <p>{{ szkola.informatyka }}</p>
+
+                <h3>Linki</h3>
+                <ul>
+                    {% for l in szkola.linki %}
+                        <li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.nazwa }}</a></li>
+                    {% endfor %}
+                </ul>
+
+                <p><small>{{ szkola.uwaga }}</small></p>
+                <p><small>{{ szkola.uwaga_fikcja }}</small></p>
+            </section>
+
+            <section class="chatbot panel" id="czat">
+                <h2>Asystent AI</h2>
+
+                <div class="rozmowa" id="rozmowa">
+                    <p class="ai">Cześć! W czym mogę Ci pomóc?</p>
+
+                    {% for wiadomosc in historia %}
+
+                        {% if wiadomosc.role == "user" %}
+                            <p class="uzytkownik">
+                                <strong>Ty:</strong>
+                                {{ wiadomosc.content }}
+                            </p>
+                        {% else %}
+                            <p class="ai">
+                                <strong>AI:</strong>
+                                {{ wiadomosc.content }}
+                            </p>
+                        {% endif %}
+
+                    {% endfor %}
+                </div>
+
+                <form method="POST" id="formularz">
+                    <input type="text" name="pytanie"
+                           placeholder="Zapytaj o nauczycieli..." required>
+                    <button type="submit">Wyślij</button>
+                </form>
+
+                <form method="POST" id="formularz-czysc">
+                    <button class="secondary-button"
+                            name="akcja" value="wyczysc">
+                        Wyczyść rozmowę
+                    </button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        Kopernik IT - projekt szkolny
+    </footer>
+
+    <script>
+    const rozmowa = document.getElementById("rozmowa");
+    const formularz = document.getElementById("formularz");
+    const formularzCzysc = document.getElementById("formularz-czysc");
+    const pole = formularz.querySelector("input[name=pytanie]");
+    const przycisk = formularz.querySelector("button");
+
+    function dodaj(klasa, etykieta, tekst) {
+        const p = document.createElement("p");
+        p.className = klasa;
+        if (etykieta) {
+            const b = document.createElement("strong");
+            b.textContent = etykieta + " ";
+            p.appendChild(b);
+        }
+        p.appendChild(document.createTextNode(tekst));
+        rozmowa.appendChild(p);
+        rozmowa.scrollTop = rozmowa.scrollHeight;
+        return p;
+    }
+
+    async function wyslij(dane) {
+        const r = await fetch("/czat", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify(dane)
+        });
+        return r.json();
+    }
+
+    formularz.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const pytanie = pole.value.trim();
+        if (!pytanie) return;
+
+        dodaj("uzytkownik", "Ty:", pytanie);
+        pole.value = "";
+        pole.disabled = przycisk.disabled = true;
+        const czekam = dodaj("ai", "AI:", "pisze...");
+
+        try {
+            const wynik = await wyslij({pytanie});
+            czekam.remove();
+            dodaj("ai", "AI:", wynik.odpowiedz);
+        } catch (err) {
+            czekam.remove();
+            dodaj("ai", "AI:", "Błąd połączenia. Spróbuj ponownie.");
+        }
+
+        pole.disabled = przycisk.disabled = false;
+        pole.focus();
+    });
+
+    formularzCzysc.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        await wyslij({akcja: "wyczysc"});
+        rozmowa.querySelectorAll(".uzytkownik, .ai:not(:first-child)").forEach(el => el.remove());
+    });
+
+    rozmowa.scrollTop = rozmowa.scrollHeight;
+    </script>
+
+</body>
+</html>

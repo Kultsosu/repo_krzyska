@@ -1,0 +1,322 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #080f1e;
+    color: #e2e8f0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 5%;
+    background: #0f172a;
+    border-bottom: 1px solid #263449;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(8, 15, 30, 0.95),
+            rgba(8, 15, 30, 0.1)
+        ),
+        url("images/tlo.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.15;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: #2563eb;
+    padding: 14px 24px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1, h2, h3 {
+    color: white;
+}
+
+p, li {
+    line-height: 1.75;
+}
+
+.teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.teacher-card {
+    display: block;
+    text-align: center;
+    padding: 25px;
+    background: #111c30;
+    border: 1px solid #263449;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #94a3b8;
+    transition: 0.3s;
+}
+
+.teacher-card:hover {
+    transform: translateY(-6px);
+    border-color: #3b82f6;
+    box-shadow: 0 8px 30px #2563eb33;
+}
+
+.teacher-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #3b82f6;
+}
+
+.teacher-card h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.teacher-card p {
+    margin-bottom: 0;
+}
+
+.panel {
+    background: #111c30;
+    padding: 28px;
+    border: 1px solid #263449;
+    border-radius: 18px;
+}
+
+.panel h2 {
+    margin-top: 0;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 24px;
+}
+
+.rozmowa {
+    background: #080f1e;
+    padding: 15px;
+    min-height: 250px;
+    max-height: 500px;
+    overflow-y: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.rozmowa p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.uzytkownik {
+    background: #1d4ed8;
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-left: 30px;
+}
+
+.ai {
+    background: #1e293b;
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-right: 30px;
+}
+
+.chatbot form {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.chatbot input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    background: #080f1e;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    color: white;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover, .primary-button:hover {
+    background: #1d4ed8;
+}
+
+.secondary-button {
+    background: #334155;
+}
+
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.profile-header h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+.profile-avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #3b82f6;
+    object-fit: cover;
+}
+
+.subject {
+    display: inline-block;
+    background: #1e3a8a;
+    color: #bfdbfe;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+.superpower {
+    border-left: 5px solid #8b5cf6;
+}
+
+blockquote {
+    margin: 15px 0;
+    padding: 16px;
+    border-left: 3px solid #3b82f6;
+    background: #080f1e;
+    border-radius: 5px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* Stopka */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #94a3b8;
+    border-top: 1px solid #263449;
+}
+
+@media (max-width: 800px) {
+    .teacher-grid,
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+}
